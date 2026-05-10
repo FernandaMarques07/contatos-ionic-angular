@@ -25,13 +25,39 @@
 @import "@ionic/angular/css/text-transformation.css";
 @import "@ionic/angular/css/flex-utils.css";
 
-/**
- * Ionic Dark Mode
- * -----------------------------------------------------
- * For more info, please see:
- * https://ionicframework.com/docs/theming/dark-mode
- */
 
-/* @import "@ionic/angular/css/palettes/dark.always.css"; */
-/* @import "@ionic/angular/css/palettes/dark.class.css"; */
-@import "@ionic/angular/css/palettes/dark.system.css";
+
+.alert-excluir .alert-wrapper {
+  border-radius: 24px !important;
+  padding: 10px !important;
+}
+
+.alert-excluir .alert-head {
+  text-align: center;
+}
+
+.alert-excluir .alert-title {
+  color: #7b4f58 !important;
+  font-size: 1.3rem !important;
+  font-weight: 700 !important;
+}
+
+.alert-excluir .alert-message {
+  color: #777 !important;
+  text-align: center;
+  font-size: 0.95rem !important;
+}
+
+.alert-excluir .alert-button {
+  font-weight: 600 !important;
+  border-radius: 12px !important;
+}
+
+.alert-excluir .alert-button-role-cancel {
+  color: #a35d6a !important;
+}
+
+.alert-excluir .alert-button-role-destructive {
+  color: #ff5c8a !important;
+}
+

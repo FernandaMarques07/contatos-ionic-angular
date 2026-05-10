@@ -68,3 +68,18 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Capacitor (se usado)
+android/
+ios/
+
+# Env files
+.env
+.env.*
+
+# Builds alternativos
+/build
+
+# Backups
+*.bak
+*.old
